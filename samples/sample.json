@@ -221,6 +221,30 @@
               "fov": 75
             }
           }
+        },
+        {
+          "id": "s7",
+          "type": "photo",
+          "label": "写真のスポット（見本）",
+          "x": 0.36,
+          "y": 0.13,
+          "note": "ふつうの写真も、地図にくっつけられます",
+          "photo": {
+            "assetId": "a-photo-sample",
+            "caption": "3階の廊下（ふつうの写真の見本）"
+          }
+        },
+        {
+          "id": "s8",
+          "type": "usdz",
+          "label": "ARのスポット（見本）",
+          "x": 0.56,
+          "y": 0.14,
+          "note": "3Dのものを、目の前の机や床に置いて見られます（iPad の Safari）",
+          "usdz": {
+            "src": "samples/ar/demo.usdz",
+            "previewAssetId": null
+          }
         }
       ]
     }
@@ -233,6 +257,14 @@
       "width": 1630,
       "height": 742,
       "src": "samples/floor-campus.jpg"
+    },
+    "a-photo-sample": {
+      "kind": "image",
+      "mime": "image/jpeg",
+      "name": "sample-photo.jpg",
+      "width": 1200,
+      "height": 643,
+      "src": "samples/photo/sample-photo.jpg"
     },
     "a-p068": {
       "kind": "image",

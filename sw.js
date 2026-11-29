@@ -1,12 +1,13 @@
 // sw.js：オフライン用。https（または localhost）のときだけ app.js・streetview.js が登録する。
 // 方針：同じ場所の html・js・json・css は「ネット優先」（取れたらそれを返してキャッシュも更新。オフラインのときだけキャッシュ）。
 // 画像・3Dモデルなどは「キャッシュ優先」（あれば返し、裏で更新）。公開した修正が、次に開いたときすぐ出るようにするため。
-const CACHE = 'tsunagu-map360-v16';
+const CACHE = 'tsunagu-map360-v17';
 const FILES = [
   './', 'index.html', 'style.css', 'app.js', 'map.js', 'viewer.js', 'spottypes.js', 'imageimport.js',
   'streetview.html', 'streetview.css', 'streetview.js', 'svcore.js', 'photobank.js', 'panoui.js', 'samples/sv-sample.json',
   'manifest.webmanifest', 'lib/three.module.min.js', 'lib/three.core.min.js',
   'samples/sample.json', 'map3d.html', 'map3d.js', 'lib/jsm/loaders/GLTFLoader.js', 'lib/jsm/controls/OrbitControls.js', 'lib/jsm/utils/BufferGeometryUtils.js', 'samples/3d/school.glb', 'samples/3d/pos3d.json', 'samples/floor-campus.jpg', 'samples/pano-corridor.jpg',
+  'sharelink.js', 'samples/photo/sample-photo.jpg',
   'samples/plans/school-top.png', 'samples/plans/kyoka-3f.png', 'samples/plans/media-3f.png', 'samples/plans/hr-3f.png',
   'samples/pano/pano-068.jpg',
   'samples/pano/pano-071.jpg',
