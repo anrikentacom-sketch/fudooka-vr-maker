@@ -1,6 +1,6 @@
 // sw.js：オフライン用。https（または localhost）のときだけ app.js が登録する。
 // 方針：キャッシュにあればそれを返し、裏で最新を取りに行く（次に開いたときに新しくなる）。
-const CACHE = 'tsunagu-map360-v5';
+const CACHE = 'tsunagu-map360-v6';
 const FILES = [
   './', 'index.html', 'style.css', 'app.js', 'map.js', 'viewer.js', 'spottypes.js', 'imageimport.js',
   'manifest.webmanifest', 'lib/three.module.min.js', 'lib/three.core.min.js',
