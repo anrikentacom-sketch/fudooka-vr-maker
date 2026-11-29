@@ -26,7 +26,7 @@ const SAMPLES = {
     { group: '3階の廊下（エレベーター〜情報学習室の前）', src: 'samples/pano/pano-093.jpg', name: '廊下の奥に窓がある所（写真093）', width: 2048, height: 1024 },
     { group: '3階の廊下（エレベーター〜情報学習室の前）', src: 'samples/pano/pano-094.jpg', name: '扉が並ぶ廊下（写真094）', width: 2048, height: 1024 },
     { group: '3階の廊下（エレベーター〜情報学習室の前）', src: 'samples/pano/pano-095.jpg', name: '教室前の廊下（写真095）', width: 2048, height: 1024 },
-    { group: 'そのほかの場所', src: 'samples/pano/pano-082.jpg', name: '机が円く並ぶ教室＝物理演習室（たぶん）（写真082）', width: 2048, height: 1024 },
+    { group: 'そのほかの場所', src: 'samples/pano/pano-082.jpg', name: '机が円く並ぶ物理演習室（写真082）', width: 2048, height: 1024 },
     { group: '3階の渡り廊下', src: 'samples/pano/pano-083.jpg', name: '3階の渡り廊下（写真083）', width: 2048, height: 1024 },
     { group: '3階の渡り廊下', src: 'samples/pano/pano-086.jpg', name: '3階の渡り廊下（写真086）', width: 2048, height: 1024 },
   ],
@@ -613,7 +613,15 @@ async function loadSample() {
 // ============================================================
 // 起動
 // ============================================================
+function show3dLink() {
+  // 3Dマップ（試作）のページが同じ場所にあるときだけ、入口のリンクを出す（1枚版などでは出さない）
+  try {
+    fetch('map3d.html', { method: 'HEAD' }).then((r) => { if (r && r.ok) { const a = $('#link-3d'); if (a) a.hidden = false; } }).catch(() => {});
+  } catch (_) { /* 無視 */ }
+}
+
 function init() {
+  show3dLink();
   mapEdit = new MapView($('#edit-map'), {
     canMoveSpots: true,
     onSpotTap: (id) => { selectedId = id; placing = false; movingId = null; renderEdit(true); $('#panel').scrollTop = 0; },
