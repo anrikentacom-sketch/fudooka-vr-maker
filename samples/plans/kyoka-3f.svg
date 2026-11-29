@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" width="1600" height="520" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<rect width="1600" height="520" fill="#fff"/>
+<text x="1580" y="24" text-anchor="end" font-size="14" fill="#444">教科研究棟 3階（学校の教室配置図 p.34 をもとに描き直し。内線番号は省略）</text>
+<path d="M928 150 V100 A81.60000000000002 60 0 0 1 1091.2 100 V150 Z" fill="#fff" stroke="#222" stroke-width="3"/>
+<rect x="948" y="85" width="123.20000000000005" height="36" fill="#fff" stroke="#222" stroke-width="2"/><text x="1009.6" y="104" font-size="20" text-anchor="middle" dominant-baseline="central" font-weight="bold" fill="#222">天文台</text>
+<rect x="40" y="150" width="180.8" height="120" fill="#fff3d0" stroke="#222" stroke-width="2"/>
+<text x="130.4" y="210" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">中会議室</text>
+<rect x="220.8" y="150" width="179.2" height="120" fill="#fff" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="310.4" y="210" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">？</text>
+<rect x="400" y="150" width="64" height="120" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="400" y1="150" x2="464" y2="270" stroke="#222" stroke-width="1.5"/><line x1="400" y1="270" x2="464" y2="150" stroke="#222" stroke-width="1.5"/>
+<rect x="464" y="150" width="56" height="120" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="492" y="210" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">西階段</text>
+<rect x="520" y="150" width="48" height="120" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="544" y="210" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">男子トイレ</text>
+<rect x="568" y="150" width="40" height="120" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="588" y="210" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">多目的トイレ</text>
+<rect x="608" y="150" width="40" height="120" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="628" y="210" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">女子トイレ</text>
+<rect x="648" y="150" width="48" height="120" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="648" y1="150" x2="696" y2="270" stroke="#222" stroke-width="1.5"/><line x1="648" y1="270" x2="696" y2="150" stroke="#222" stroke-width="1.5"/>
+<rect x="696" y="150" width="80" height="120" fill="#e3f2dc" stroke="#222" stroke-width="2"/>
+<text x="736" y="210" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">物理研究室</text>
+<rect x="776" y="150" width="76.80000000000007" height="120" fill="#e3f2dc" stroke="#222" stroke-width="2"/>
+<text x="814.4000000000001" y="210" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">物理準備室</text>
+<rect x="852.8000000000001" y="150" width="187.19999999999993" height="120" fill="#e3f2dc" stroke="#222" stroke-width="2"/>
+<text x="946.4000000000001" y="210" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">物理実験室</text>
+<rect x="1040" y="150" width="56" height="120" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="1068" y="210" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">東階段</text>
+<rect x="1096" y="150" width="51.200000000000045" height="120" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="1096" y1="150" x2="1147.2" y2="270" stroke="#222" stroke-width="1.5"/><line x1="1096" y1="270" x2="1147.2" y2="150" stroke="#222" stroke-width="1.5"/>
+<rect x="1147.2" y="150" width="180.79999999999995" height="120" fill="#fff" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="1237.6" y="210" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">？</text>
+<rect x="1328" y="150" width="176" height="120" fill="#fbe3cf" stroke="#222" stroke-width="2"/>
+<text x="1416" y="210" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">生徒会室</text>
+<rect x="40" y="290" width="368" height="140" fill="#fff3d0" stroke="#222" stroke-width="2"/>
+<text x="224" y="360" font-size="22" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">大講義室</text>
+<rect x="408" y="290" width="56" height="140" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="436" y="360" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">連絡通路</text>
+<rect x="464" y="290" width="52.799999999999955" height="140" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="464" y1="290" x2="516.8" y2="430" stroke="#222" stroke-width="1.5"/><line x1="464" y1="430" x2="516.8" y2="290" stroke="#222" stroke-width="1.5"/>
+<rect x="516.8" y="290" width="259.20000000000005" height="140" fill="#9ec9ff" stroke="#222" stroke-width="4"/>
+<text x="646.4" y="360" font-size="26" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="bold">情報学習室</text>
+<rect x="776" y="290" width="96" height="140" fill="#e3f2dc" stroke="#222" stroke-width="2"/>
+<text x="824" y="350.625" font-size="15" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">情報研究室</text>
+<text x="824" y="369.375" font-size="15" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">含サーバー室</text>
+<rect x="872" y="290" width="160" height="140" fill="#e3f2dc" stroke="#222" stroke-width="2"/>
+<text x="952" y="360" font-size="19" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">物理講義室</text>
+<rect x="1032" y="290" width="56" height="140" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="1032" y1="290" x2="1088" y2="430" stroke="#222" stroke-width="1.5"/><line x1="1032" y1="430" x2="1088" y2="290" stroke="#222" stroke-width="1.5"/>
+<rect x="1088" y="290" width="56" height="140" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="1116" y="360" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">連絡通路</text>
+<rect x="1144" y="290" width="184" height="140" fill="#fbe3cf" stroke="#222" stroke-width="2"/>
+<text x="1236" y="360" font-size="19" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">国語研究室</text>
+<rect x="1328" y="290" width="176" height="140" fill="#fbe3cf" stroke="#222" stroke-width="2"/>
+<text x="1416" y="360" font-size="19" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">数学研究室</text>
+<text x="40" y="470" font-size="14" fill="#555">？＝写真から読み取れなかった部屋（空の箱）　×＝写真で×印の区画</text>
+</svg>

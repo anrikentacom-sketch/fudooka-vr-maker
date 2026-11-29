@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" width="1600" height="520" font-family="Hiragino Sans, Noto Sans JP, sans-serif">
+<rect width="1600" height="520" fill="#fff"/>
+<text x="1580" y="24" text-anchor="end" font-size="14" fill="#444">HR棟 3階（学校の教室配置図 p.34 をもとに描き直し。内線番号は省略）</text>
+<rect x="40" y="130" width="59.2" height="120" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="69.6" y="190" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">女子トイレ</text>
+<rect x="99.2" y="130" width="136" height="120" fill="#eef6fb" stroke="#222" stroke-width="2"/>
+<text x="167.20000000000002" y="190" font-size="18" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">水</text>
+<rect x="235.20000000000002" y="130" width="56.00000000000003" height="120" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="263.20000000000005" y="190" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">男子トイレ</text>
+<rect x="291.20000000000005" y="130" width="120" height="120" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="351.20000000000005" y="190" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">西階段</text>
+<rect x="411.20000000000005" y="130" width="48" height="120" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="435.20000000000005" y="190" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">連絡通路</text>
+<rect x="459.20000000000005" y="130" width="632" height="120" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="775.2" y="190" font-size="24" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">吹き抜け</text>
+<rect x="1091.2" y="130" width="48" height="120" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="1115.2" y="190" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">連絡通路</text>
+<rect x="1139.2" y="130" width="136" height="120" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="1207.2" y="190" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">東階段</text>
+<rect x="1275.2" y="130" width="56" height="120" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="1303.2" y="190" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">男子トイレ</text>
+<rect x="1331.2" y="130" width="120" height="120" fill="#eef6fb" stroke="#222" stroke-width="2"/>
+<text x="1391.2" y="190" font-size="18" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">水</text>
+<rect x="1451.2" y="130" width="56" height="120" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="1479.2" y="190" font-size="17" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">女子トイレ</text>
+<rect x="40" y="250" width="123.19999999999999" height="150" fill="#fff3d0" stroke="#222" stroke-width="2"/>
+<text x="101.6" y="325" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">2-9</text>
+<rect x="163.2" y="250" width="120.00000000000006" height="150" fill="#fff3d0" stroke="#222" stroke-width="2"/>
+<text x="223.20000000000002" y="325" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">2-8</text>
+<rect x="283.20000000000005" y="250" width="55.99999999999994" height="150" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="311.20000000000005" y="325" font-size="15" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">女子更衣室</text>
+<rect x="339.2" y="250" width="48.00000000000006" height="150" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="363.20000000000005" y="325" font-size="15" fill="#222" text-anchor="middle" dominant-baseline="central" writing-mode="vertical-rl" style="text-orientation:upright;writing-mode:vertical-rl" font-weight="normal">洗面コーナー</text>
+<rect x="387.20000000000005" y="250" width="128" height="150" fill="#fff3d0" stroke="#222" stroke-width="2"/>
+<text x="451.20000000000005" y="325" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">2-7</text>
+<rect x="515.2" y="250" width="120" height="150" fill="#fff3d0" stroke="#222" stroke-width="2"/>
+<text x="575.2" y="325" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">2-6</text>
+<rect x="635.2" y="250" width="240" height="150" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="755.2" y="325" font-size="22" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">ラウンジ</text>
+<rect x="875.2" y="250" width="32" height="150" fill="#dcdcdc" stroke="#222" stroke-width="2"/>
+<text x="891.2" y="325" font-size="14" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">EV</text>
+<rect x="907.2" y="250" width="120" height="150" fill="#fff3d0" stroke="#222" stroke-width="2"/>
+<text x="967.2" y="325" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">2-5</text>
+<rect x="1027.2" y="250" width="120" height="150" fill="#fff3d0" stroke="#222" stroke-width="2"/>
+<text x="1087.2" y="325" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">2-4</text>
+<rect x="1147.2" y="250" width="120" height="150" fill="#fff3d0" stroke="#222" stroke-width="2"/>
+<text x="1207.2" y="325" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">2-3</text>
+<rect x="1267.2" y="250" width="120" height="150" fill="#fff3d0" stroke="#222" stroke-width="2"/>
+<text x="1327.2" y="325" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">2-2</text>
+<rect x="1387.2" y="250" width="120" height="150" fill="#fff3d0" stroke="#222" stroke-width="2"/>
+<text x="1447.2" y="325" font-size="20" fill="#222" text-anchor="middle" dominant-baseline="central" font-weight="normal">2-1</text>
+<text x="40" y="450" font-size="14" fill="#555">注：写真ではHR棟の上から2段目（3F）。教室名は写真のとおり「2-1〜2-9」。「水」は写真で「水」と書かれた小さな箱の区画。</text>
+</svg>
